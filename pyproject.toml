@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-    {name = "Kotaro Muroi"},
+    {name = "Subaru Muroi"},
 ]
 dependencies = [
     "numpy>=1.24",
